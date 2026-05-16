@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Michael Jackson | Cinematic Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="film-grain" aria-hidden="true"></div>
+
+    <header class="site-header" aria-label="Primary">
+      <a class="brand" href="index.html" aria-label="Journey home">
+        <span class="brand-portrait">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Jackson_-_High_Res_version_(4518178333).jpg"
+            alt=""
+          />
+        </span>
+        <span class="brand-copy">
+          <strong>Michael Jackson</strong>
+          <small>Cinematic archive</small>
+        </span>
+      </a>
+      <nav class="chapter-nav reel-nav" aria-label="Site navigation">
+        <a href="index.html" data-nav="home">Opening</a>
+        <a href="story.html" data-nav="story">Story</a>
+        <a href="albums.html" data-nav="albums">Albums</a>
+        <a href="legacy.html" data-nav="legacy">Legacy</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero portrait-hero" id="opening" data-hero>
+        <div class="hero-backdrop" aria-hidden="true">
+          <img
+            class="hero-image"
+            src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Michael_Jackson_-_High_Res_version_(4518178333).jpg"
+            alt="Michael Jackson on stage in 1988, high resolution performance photo"
+          />
+          <div class="spotlight"></div>
+          <div class="stage-lines"></div>
+          <div class="crowd"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">A cinematic biography experience</p>
+          <h1 class="interactive-title" aria-label="Michael Jackson">
+            <span class="title-line">
+              <span>M</span><span>i</span><span>c</span><span>h</span><span>a</span><span>e</span><span>l</span>
+            </span>
+            <span class="title-line">
+              <span>J</span><span>a</span><span>c</span><span>k</span><span>s</span><span>o</span><span>n</span>
+            </span>
+          </h1>
+          <p class="hero-subtitle">
+            A multi-page journey through childhood fame, artistic breakthrough,
+            public struggle, the unfinished comeback, and the legacy that still
+            shapes music, dance, and performance.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="story.html">Enter the story</a>
+            <a class="button ghost" href="albums.html">Explore albums</a>
+          </div>
+        </div>
+
+        <aside class="hero-card hero-reel-card" aria-label="Experience overview">
+          <span>Now Showing</span>
+          <strong>1958-2009</strong>
+          <small>Story, albums, legacy, sources</small>
+          <div class="mini-reel" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </aside>
+      </section>
+
+      <section class="home-console" aria-label="Journey sections">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Choose a reel</p>
+          <h2>Built Like a Documentary</h2>
+          <p>
+            The experience is now split into focused pages so each part can grow
+            richer without turning the homepage into a wall of text.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <a class="feature-card reveal" href="story.html">
+            <span>01</span>
+            <h3>Original Story</h3>
+            <p>
+              A flowing biography based on public chronology, from Gary,
+              Indiana to the final days before <em>This Is It</em>.
+            </p>
+          </a>
+          <a class="feature-card reveal" href="albums.html">
+            <span>02</span>
+            <h3>Album Reel</h3>
+            <p>
+              Era-defining records with visual cards, context, and room for
+              tracks, videos, awards, and tour moments.
+            </p>
+          </a>
+          <a class="feature-card reveal" href="legacy.html">
+            <span>03</span>
+            <h3>Legacy Wall</h3>
+            <p>
+              A professional summary of influence across dance, music videos,
+              fashion, stagecraft, and global pop culture.
+            </p>
+          </a>
+        </div>
+      </section>
+
+      <section class="quote-band reveal">
+        <p>One performer. Three movements. A story too large for one page.</p>
+        <a class="button primary" href="story.html">Start reading</a>
+      </section>
+    </main>
+
+    <footer class="sources">
+      <span>Sources used for facts and images:</span>
+      <a href="https://www.britannica.com/biography/Michael-Jackson">Britannica</a>
+      <a href="https://en.wikipedia.org/wiki/Michael_Jackson">Michael Jackson</a>
+      <a href="https://commons.wikimedia.org/wiki/File:Michael_Jackson_-_High_Res_version_(4518178333).jpg">Hero photo by Alan Light</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
